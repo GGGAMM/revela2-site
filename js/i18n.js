@@ -7,9 +7,9 @@
     pt: "https://apps.apple.com/br/app/id6779723504",
   };
   var TIKTOK = {
-    es: "https://www.tiktok.com/@usalab.ia?lang=es",
-    en: "https://www.tiktok.com/@usalab.ia?lang=en",
-    pt: "https://www.tiktok.com/@usalab.ia?lang=pt-BR",
+    es: "https://www.tiktok.com/@usarevela2?lang=es",
+    en: "https://www.tiktok.com/@usarevela2?lang=en",
+    pt: "https://www.tiktok.com/@usarevela2?lang=pt-BR",
   };
   var BADGES = {
     apple: {
